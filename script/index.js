@@ -18,7 +18,7 @@
     function setTheme(theme, persist) {
         document.body.dataset.theme = theme;
         if (themeColor) {
-            themeColor.content = theme === 'dark' ? '#0b1220' : '#ffffff';
+            themeColor.content = theme === 'dark' ? '#0b1220' : '#fffaf5';
         }
         if (themeToggle) {
             const nextTheme = theme === 'dark' ? 'light' : 'dark';
@@ -47,7 +47,7 @@
 
         setTheme(savedTheme === 'dark' || savedTheme === 'light'
             ? savedTheme
-            : 'dark', false);
+            : document.body.dataset.theme || 'light', false);
 
         themeToggle.addEventListener('click', function () {
             setTheme(document.body.dataset.theme === 'dark' ? 'light' : 'dark', true);
@@ -141,7 +141,7 @@
         });
 
         const revealItems = document.querySelectorAll(
-            '.section-heading, .service-card, .glass-panel, .timeline-item, .about-copy, .contact-card'
+            '.section-heading, .service-card, .glass-panel, .timeline-item, .about-copy, .contact-card, .featured-work-card'
         );
         const revealObserver = new IntersectionObserver(function (entries, observer) {
             entries.forEach(function (entry) {

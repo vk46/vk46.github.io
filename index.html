@@ -4,28 +4,29 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Vinay Kumar's portfolio showcasing experience, services, and technical skills." />
-    <meta name="theme-color" content="#0b1220" />
+    <meta name="theme-color" content="#fffaf5" />
     <title>Vinay Kumar | Full-Stack Engineer</title>
     <link rel="icon" type="image/png" href="images/vk.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/font-awesome.min.css" />
-    <link rel="stylesheet" href="css/style.css?v=skill-category-cards" />
+    <link rel="stylesheet" href="css/style.css?v=editorial-orange-dark-2" />
     <script src="script/index.js" defer></script>
 </head>
-<body data-theme="dark">
+<body data-theme="light">
     <div class="reading-progress" aria-hidden="true"><span></span></div>
     <header class="site-header">
         <div class="container nav-shell">
             <a href="#home" class="brand" aria-label="Vinay Kumar home">
-                <span>VK</span> Vinay Kumar
+                <span>VK</span><span class="brand-name">Vinay Kumar</span>
             </a>
 
             <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
                 <a href="#about">About</a>
                 <a href="#services">Services</a>
                 <a href="#skills">Skills</a>
+                <a href="work.html">Work</a>
                 <a href="#experience">Experience</a>
                 <a href="#contact">Contact</a>
             </nav>
@@ -46,58 +47,52 @@
     <main>
         <section class="hero" id="home">
             <div class="container hero-grid">
+                <div class="hero-topline">
+                    <p class="hero-greeting"><span aria-hidden="true">👋</span> Hello, I’m <strong>Vinay Kumar</strong></p>
+                    <div class="hero-socials" aria-label="Social links">
+                        <a href="https://github.com/vk46" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fa fa-github" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/imvk46" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa fa-linkedin" aria-hidden="true"></i>
+                        </a>
+                        <a href="mailto:vk.hack46@gmail.com" aria-label="Email Vinay">
+                            <i class="fa fa-envelope" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
                 <div class="hero-copy">
-                    <p class="eyebrow">Bengaluru, India</p>
-                    <h1>Full-Stack Engineer building polished digital experiences.</h1>
+                    <p class="eyebrow">Full-Stack Engineer <span aria-hidden="true">·</span> Bengaluru, India</p>
+                    <div class="hero-name-wrap">
+                        <svg class="hero-skill-arc" viewBox="0 0 1000 220" role="img" aria-label="Java, Spring Boot, React, Angular, and cloud engineering">
+                            <defs>
+                                <path id="hero-skill-path" d="M 42 195 C 230 20 770 20 958 195" />
+                            </defs>
+                            <text>
+                                <textPath href="#hero-skill-path">JAVA  ·  SPRING BOOT  ·  REACT  ·  ANGULAR  ·  MICROSERVICES  ·  CLOUD  ·  JAVA  ·  SPRING BOOT  ·</textPath>
+                            </text>
+                        </svg>
+                        <h1 aria-label="Vinay Kumar"><span>VINAY</span><span>KUMAR</span>                        </h1>
+                    </div>
                     <p class="lead">
-                        I design and build robust web applications with a strong focus on clean architecture,
-                        performance, and user experience. With over <span class="total_experience">8+</span> years in software engineering,
-                        I help teams ship scalable products from idea to production.
+                        Full-Stack Engineer crafting thoughtful digital experiences, scalable systems, and products
+                        that feel effortless to use. Building for the web for <span class="total_experience">8+</span> years.
                     </p>
 
                     <div class="hero-actions">
-                        <a class="btn btn-primary" href="#contact">Let’s work together</a>
-                        <a class="btn btn-secondary" href="#experience">My journey</a>
+                        <a class="btn btn-primary" href="work.html">Explore my work <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+                        <a class="btn btn-secondary" href="#contact">Let’s talk <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
                         <a class="btn btn-secondary" href="https://drive.google.com/file/d/116qLX8tFyprcihuaOVSpHZegTStgeqz9/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View Resume</a>
                     </div>
 
                     <ul class="tech-tags" aria-label="Core technologies">
-                        <li>Java</li>
-                        <li>Spring Boot</li>
-                        <li>React</li>
-                        <li>Angular</li>
-                        <li>Microservices</li>
-                        <li>MySQL</li>
+                        <li><span>01</span> Java &amp; Spring</li>
+                        <li><span>02</span> React &amp; Angular</li>
+                        <li><span>03</span> Cloud &amp; APIs</li>
                     </ul>
                 </div>
 
-                <div class="hero-visual">
-                    <div class="profile-panel">
-                        <div class="avatar-wrap">
-                            <img src="images/about.jpg" alt="Vinay Kumar" />
-                        </div>
-
-                        <!-- <div class="presence-badge">
-                            <span class="dot"></span>
-                            Available for opportunities
-                        </div> -->
-
-                        <div class="mini-stats">
-                            <div>
-                                <strong class="total_experience">9+</strong>
-                                <span>Years</span>
-                            </div>
-                            <div>
-                                <strong>15+</strong>
-                                <span>Projects</span>
-                            </div>
-                            <div>
-                                <strong>5</strong>
-                                <span>Companies</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -190,6 +185,54 @@
                 </div>
             </div>
         </section>
+
+        <!-- Temporarily hidden; restore this featured-work section when ready.
+        <section class="section featured-work" id="work">
+            <div class="container">
+                <div class="featured-work-heading">
+                    <div class="section-heading">
+                        <p class="eyebrow accent-dark">Selected work</p>
+                        <h2>From complex systems to clear experiences.</h2>
+                    </div>
+                    <a class="text-link" href="work.html">Explore the portfolio <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+                <div class="featured-work-grid">
+                    <article class="featured-work-card">
+                        <div class="featured-work-art" aria-hidden="true"></div>
+                        <div class="featured-work-content">
+                            <div class="featured-work-meta"><span>Engineering</span><span>01</span></div>
+                            <h3>Enterprise web applications</h3>
+                            <p>Maintainable frontend and backend foundations for business-critical workflows.</p>
+                        </div>
+                    </article>
+                    <article class="featured-work-card">
+                        <div class="featured-work-art" aria-hidden="true"></div>
+                        <div class="featured-work-content">
+                            <div class="featured-work-meta"><span>Backend</span><span>02</span></div>
+                            <h3>Scalable API services</h3>
+                            <p>REST APIs and service boundaries focused on clarity, security, and resilience.</p>
+                        </div>
+                    </article>
+                    <article class="featured-work-card">
+                        <div class="featured-work-art" aria-hidden="true"></div>
+                        <div class="featured-work-content">
+                            <div class="featured-work-meta"><span>Interface</span><span>03</span></div>
+                            <h3>Responsive product experiences</h3>
+                            <p>Polished React and Angular interfaces that work across devices and teams.</p>
+                        </div>
+                    </article>
+                    <article class="featured-work-card">
+                        <div class="featured-work-art" aria-hidden="true"></div>
+                        <div class="featured-work-content">
+                            <div class="featured-work-meta"><span>Delivery</span><span>04</span></div>
+                            <h3>Cloud-ready delivery</h3>
+                            <p>Practical CI/CD, source control, and deployment practices for reliable releases.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        -->
 
         <section class="section" id="skills">
             <div class="container">
