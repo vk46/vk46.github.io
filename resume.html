@@ -3,68 +3,195 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vinay Kumar Resume</title>
+  <meta name="description" content="Resume of Vinay Kumar Palla, Lead Software Engineer with 9+ years of experience in Java, Spring Boot, microservices, AWS, and GCP." />
+  <title>Vinay Kumar Palla | Resume</title>
   <style>
-    body {
+    :root {
+      color-scheme: light;
       font-family: Arial, sans-serif;
-      margin: 40px auto;
-      max-width: 900px;
       color: #1f2937;
-      line-height: 1.6;
+      background: #f1f5f9;
     }
-    h1, h2, h3, p { margin: 0 0 8px; }
-    .header { border-bottom: 2px solid #dbeafe; padding-bottom: 12px; margin-bottom: 20px; }
-    .contact { margin-top: 10px; }
-    .section { margin-top: 24px; }
-    .role { font-weight: bold; }
-    ul { margin: 8px 0 0 20px; }
-    .meta { color: #475569; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.6; }
+    a { color: #155e75; }
+    .resume { max-width: 960px; margin: 32px auto; padding: 48px; background: #fff; }
+    .header { padding-bottom: 24px; border-bottom: 2px solid #dbeafe; }
+    .header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { color: #ea580c; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; }
+    .headline { margin-top: 8px; font-size: 1.1rem; font-weight: 600; }
+    .location { margin-top: 4px; color: #64748b; }
+    .download {
+      display: inline-block;
+      flex: 0 0 auto;
+      padding: 10px 16px;
+      border-radius: 6px;
+      background: #ea580c;
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .download:hover, .download:focus-visible { background: #c2410c; }
+    .contact { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 16px; }
+    .contact a { overflow-wrap: anywhere; }
+    section { margin-top: 28px; }
+    h2 { margin-bottom: 12px; font-size: 1.35rem; color: #0f3b4d; }
+    h3 { font-size: 1.05rem; }
+    .summary p + p { margin-top: 10px; }
+    .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 24px; }
+    .skills p { margin: 0; }
+    .job + .job { margin-top: 22px; }
+    .job-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; }
+    .role, .meta { color: #475569; }
+    .meta { margin-top: 2px; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li + li { margin-top: 4px; }
+    .list-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+    .list-columns section { margin-top: 0; }
+    .education-degree { margin-top: 3px; }
+    @media (max-width: 640px) {
+      .resume { margin: 0; padding: 24px 20px; }
+      .header-top { flex-direction: column; }
+      .skills, .list-columns { grid-template-columns: 1fr; }
+      .job-heading { display: block; }
+    }
+    @media print {
+      :root { background: #fff; }
+      .resume { max-width: none; margin: 0; padding: 0; }
+      .download { display: none; }
+      section, .job { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
   </style>
 </head>
 <body>
-  <div class="header">
-    <h1>Vinay Kumar</h1>
-    <p class="role">Full-Stack Engineer</p>
-    <p class="contact">Bengaluru, India | vk.hack46@gmail.com | <a href="https://www.linkedin.com/in/imvk46">linkedin.com/in/imvk46</a> | <a href="https://github.com/vk46">github.com/vk46</a></p>
-  </div>
+  <main class="resume">
+    <header class="header">
+      <div class="header-top">
+        <div>
+          <h1>Vinay Kumar Palla</h1>
+          <p class="location">Bengaluru, Karnataka, India</p>
+        </div>
+        <a class="download" href="https://drive.google.com/file/d/116qLX8tFyprcihuaOVSpHZegTStgeqz9/view" target="_blank" rel="noopener noreferrer">Download Resume</a>
+      </div>
+      <div class="contact">
+        <a href="mailto:vk.hack46@gmail.com">vk.hack46@gmail.com</a>
+        <a href="https://www.linkedin.com/in/imvk46">linkedin.com/in/imvk46</a>
+        <a href="https://vk46.github.io/">vk46.github.io</a>
+      </div>
+    </header>
 
-  <div class="section">
-    <h2>Professional Summary</h2>
-    <p>Full-Stack Engineer with 8+ years of experience building scalable web applications and digital products. Experienced in frontend, backend, cloud-ready systems, and product-focused engineering across multiple business domains.</p>
-  </div>
+    <section class="summary">
+      <h2>Professional Summary</h2>
+      <p>Senior Software Engineer with 9+ years of experience designing, developing, and supporting enterprise-scale applications using Java 17, Spring Boot, microservices, REST APIs, Angular, AWS, and GCP. Experienced in building scalable, secure, high-availability solutions for business-critical environments and collaborating across product, architecture, QA, and DevOps teams.</p>
+      <p>Strengths include backend and cloud-native development, CI/CD, database performance, technical design, mentoring, production support, and root cause analysis. Currently expanding knowledge of Generative AI, Python, Apache Spark, and BigQuery, with a particular interest in FinTech, banking, and financial services.</p>
+    </section>
 
-  <div class="section">
-    <h2>Core Skills</h2>
-    <ul>
-      <li>Java, Spring Boot, Spring Security</li>
-      <li>JavaScript, TypeScript, Angular, React</li>
-      <li>HTML, CSS, Bootstrap, Responsive UI</li>
-      <li>MySQL, MongoDB, Oracle</li>
-      <li>Microservices, REST APIs, CI/CD, Git</li>
-    </ul>
-  </div>
+    <section>
+      <h2>Core Skills</h2>
+      <div class="skills">
+        <p><strong>Backend:</strong> Java 17, Spring Boot, Spring Security, Hibernate, RESTful APIs, Microservices, Spring Cloud</p>
+        <p><strong>Cloud:</strong> AWS, GCP, distributed systems, cloud-native applications</p>
+        <p><strong>Frontend:</strong> Angular, TypeScript, JavaScript, HTML5</p>
+        <p><strong>DevOps &amp; delivery:</strong> Jenkins, Git, Maven, CI/CD, Agile, TDD</p>
+        <p><strong>Data:</strong> SQL, MySQL, PostgreSQL, BigQuery, Apache Spark</p>
+        <p><strong>Engineering:</strong> Technical design, code reviews, mentoring, monitoring, production support, troubleshooting, optimization</p>
+      </div>
+    </section>
 
-  <div class="section">
-    <h2>Experience</h2>
-    <p class="role">Senior Software Engineer | Ascendion | Apr 2022 – Present</p>
-    <p>Working on enterprise-scale application delivery with a focus on product quality, scalable engineering practices, and client-facing solutions.</p>
+    <section>
+      <h2>Professional Experience</h2>
+      <article class="job">
+        <div class="job-heading">
+          <h3>Ascendion <span class="role">| Senior Software Engineer</span></h3>
+          <p class="meta">April 2022 – Present</p>
+        </div>
+        <p class="meta">Bengaluru, Karnataka, India</p>
+        <ul>
+          <li>Build scalable microservices and RESTful APIs using Java, Spring, and Spring Boot.</li>
+          <li>Design robust applications focused on performance, reliability, high availability, and large-scale traffic.</li>
+          <li>Design and optimize databases for high-volume, business-critical applications.</li>
+          <li>Use AWS services including EC2, RDS, and S3 to deliver cloud-based solutions.</li>
+          <li>Support CI/CD delivery using Jenkins, Maven, Git, and JIRA; apply test-driven development to maintain code quality.</li>
+          <li>Collaborate with end users, project managers, business analysts, development and testing teams, and other stakeholders.</li>
+        </ul>
+      </article>
 
-    <p class="role">Senior Full-Stack Engineer | Dreammithra Pvt. Ltd. | Jul 2020 – Mar 2022</p>
-    <p>Built and maintained web applications, backend services, and product workflows for business operations and user engagement.</p>
+      <article class="job">
+        <div class="job-heading">
+          <h3>Dreammithra <span class="role">| Java Full Stack Engineer</span></h3>
+          <p class="meta">July 2020 – March 2022</p>
+        </div>
+        <p class="meta">Bengaluru, Karnataka, India</p>
+        <ul>
+          <li>Planned, designed, developed, tested, and maintained Java-based business applications with developers, business analysts, and software architects.</li>
+          <li>Designed, developed, and unit-tested applications to established standards; guided team delivery and mentored teammates.</li>
+          <li>Reviewed solution designs and code, packaged releases, and supported deployment management.</li>
+          <li>Analyzed and resolved technical and application problems and provided third-level support to business users.</li>
+          <li>Researched and evaluated software products.</li>
+        </ul>
+      </article>
 
-    <p class="role">Senior Software Engineer | iTroSys Pvt. Ltd. | Feb 2019 – May 2020</p>
-    <p>Contributed to software engineering responsibilities across frontend and backend systems with emphasis on maintainability and performance.</p>
+      <article class="job">
+        <div class="job-heading">
+          <h3>iTroSys <span class="role">| Senior Java Software Engineer</span></h3>
+          <p class="meta">February 2019 – May 2020</p>
+        </div>
+        <p class="meta">Bengaluru, Karnataka, India</p>
+        <ul>
+          <li>Drove design and implementation of durable, scalable, secure software solutions for critical customer problems and service integrations.</li>
+          <li>Recommended best practices for application and platform development and developer tools.</li>
+          <li>Worked with cross-functional teams to validate specifications and propose solutions to meet project objectives.</li>
+          <li>Kept current with industry practices, shared learnings, and evaluated emerging technologies.</li>
+        </ul>
+      </article>
 
-    <p class="role">UI Developer | TeamLease Services Limited | Aug 2018 – Nov 2018</p>
-    <p>Developed clean, responsive user interfaces based on product requirements and business workflows.</p>
+      <article class="job">
+        <div class="job-heading">
+          <h3>TeamLease Services Limited <span class="role">| UI Developer</span></h3>
+          <p class="meta">August 2018 – November 2018</p>
+        </div>
+        <p class="meta">Bengaluru, Karnataka, India</p>
+        <ul>
+          <li>Designed and developed applications, modules, and features using front-end technologies including HTML, CSS, and JavaScript.</li>
+          <li>Collaborated on responsive web interfaces and integrations with systems such as CoreLink.</li>
+          <li>Worked in Agile teams, adapting to changing requirements and communicating progress and issues with onshore stakeholders.</li>
+        </ul>
+      </article>
 
-    <p class="role">Software Engineer | Vistara IT Solutions Pvt. Ltd. | Dec 2016 – Aug 2018</p>
-    <p>Worked on application development using web technologies and contributed to client projects in a fast-moving engineering environment.</p>
-  </div>
+      <article class="job">
+        <div class="job-heading">
+          <h3>Vistara IT Solutions Private Limited <span class="role">| Software Engineer</span></h3>
+          <p class="meta">December 2016 – August 2018</p>
+        </div>
+        <p class="meta">Bengaluru, Karnataka, India</p>
+        <ul>
+          <li>Developed Java interfaces and managed source configuration in an Agile environment.</li>
+          <li>Built applications, components, and features, including admin-panel modules.</li>
+          <li>Interpreted functional and technical specifications, fixed backend and frontend bugs, and contributed to design, development, and unit testing.</li>
+        </ul>
+      </article>
+    </section>
 
-  <div class="section">
-    <h2>Education</h2>
-    <p>B.Tech, Jawaharlal Nehru Technological University, Hyderabad (2015)</p>
-  </div>
+    <div class="list-columns">
+      <section>
+        <h2>Education</h2>
+        <h3>Jawaharlal Nehru Technological University</h3>
+        <p class="education-degree">Bachelor of Technology (B.Tech), Electronics &amp; Communication Engineering · 2011–2015</p>
+      </section>
+      <section>
+        <h2>Certifications &amp; Awards</h2>
+        <ul>
+          <li>Kafka Fundamentals for Java Developers</li>
+          <li>Google Cloud Platform (GCP) Fundamentals</li>
+          <li>Python 3</li>
+          <li>Google BigQuery &amp; PostgreSQL</li>
+          <li>Apache Spark 3</li>
+          <li>Team Mentor, The High Flyer, Spot Award</li>
+        </ul>
+      </section>
+    </div>
+  </main>
 </body>
 </html>
